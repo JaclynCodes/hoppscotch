@@ -30,7 +30,7 @@
     "do-test": "pnpm run test"
   },
   "dependencies": {
-    "@apollo/server": "4.12.1",
+    "@apollo/server": "5.4.0",
     "@nestjs-modules/mailer": "2.0.2",
     "@nestjs/apollo": "13.1.0",
     "@nestjs/common": "11.1.5",
